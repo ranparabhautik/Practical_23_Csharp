@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EmployeeManagement.BAL/EmployeeManagement.BAL.csproj" />
+  <Project Path="EmployeeManagement.DAL/EmployeeManagement.DAL.csproj" />
+  <Project Path="EmployeeManagement.Models/EmployeeManagement.Models.csproj" />
+  <Project Path="EmployeeManagement23/EmployeeManagement.API.csproj" />
+</Solution>
